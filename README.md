@@ -52,7 +52,7 @@ Here are some ideas to get you started:
 ## Projects
 
 ### set-wall
-A TypeScript CLI tool I'm building for managing wallpapers on Linux<a href="https://joedev37.github.io/set-wall-web/">(Link)</a>.
+A TypeScript CLI tool I'm building for managing wallpapers on Linux<a href="https://joedev37.github.io/set-wall-web/"> (Link)</a>.
 
 ### Phaser Projects
 A collection of small games I've built while learning Phaser:
