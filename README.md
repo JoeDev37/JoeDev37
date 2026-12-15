@@ -21,13 +21,13 @@ Here are some ideas to get you started:
   Hey, I'm Joe, a computer science student who enjoys building things, learning by doing, and messing around with Linux. I like making small projects, experimenting with different ideas.
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/JoeDev37">GitHub</a>
   ·
   <a href="https://x.com/JoeDev_3_7">X / Twitter</a>
   ·
   <a href="https://discord.gg/kuVFscpW9f">Discord</a>
-</p>
+</p> -->
 
 ---
 
