@@ -70,14 +70,17 @@ programming, Linux, games, and learning can hang out.
 ---
 
 ## Find Me
+
 <p align="center">
   <a href="https://github.com/JoeDev37">
-    <img src="https://img.shields.io/badge/GitHub-JoeDev37-11111b?style=for-the-badge&logo=github&logoColor=bac2de&labelColor=11111b" />
+    <img src="https://readmecodegen.vercel.app/api/social-icon?name=github&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="GitHub" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://x.com/JoeDev_3_7">
-    <img src="https://img.shields.io/badge/X-11111b?style=for-the-badge&logo=x&logoColor=cdd6f4&labelColor=11111b" />
+    <img src="https://readmecodegen.vercel.app/api/social-icon?name=x&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="X" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://discord.gg/kuVFscpW9f">
-    <img src="https://img.shields.io/badge/Discord-11111b?style=for-the-badge&logo=discord&logoColor=89b4fa&labelColor=11111b" />
+    <img src="https://readmecodegen.vercel.app/api/social-icon?name=discord&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="Discord" />
   </a>
 </p>
