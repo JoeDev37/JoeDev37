@@ -80,6 +80,10 @@ programming, Linux, games, and learning can hang out.
     <img src="https://readmecodegen.vercel.app/api/social-icon?name=x&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="X" />
   </a>
   &nbsp;&nbsp;
+  <a href="https://www.instagram.com/joedev_3_7/">
+    <img src="https://readmecodegen.vercel.app/api/social-icon?name=instagram&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;
   <a href="https://discord.gg/kuVFscpW9f">
     <img src="https://readmecodegen.vercel.app/api/social-icon?name=discord&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="Discord" />
   </a>
