@@ -84,7 +84,7 @@ programming, Linux, games, and learning can hang out.
     <img src="https://readmecodegen.vercel.app/api/social-icon?name=instagram&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="Instagram" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://discord.gg/kuVFscpW9f">
+  <a href="https://discord.gg/AJ9UgkWb3H">
     <img src="https://readmecodegen.vercel.app/api/social-icon?name=discord&color=cdd6f4&bg=%23313444&shape=circle&size=48" width="48" height="48" alt="Discord" />
   </a>
 </p>
